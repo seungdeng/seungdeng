@@ -42,13 +42,21 @@ A Multi-Faceted Recommender System for Mitigating Filter Bubbles
 ### [MAS_Experiments](https://github.com/seungdeng/MAS_Experiments)  
 **LLM 멀티에이전트 아이디어 구체화 및 실험 설계**  
 
-###  [2026-Seoul-Bigdata-Contest](https://github.com/2026-DSLab/2026-Seoul-Bigdata-Contest)
-**서울시 빅데이터 활용 경진대회 🏆 (최우수상 수상)**  
-상권더하기: LLM 멀티에이전트 기반 고객 중심 유동적 상권 재정의 솔루션 서비스
+### [상권더하기](https://github.com/2026-DSLab/2026-Seoul-Bigdata-Contest)
 
-### [2026-FTC-Contest](https://github.com/2026-DSLab/2026-FTC-Contest)
-**AI 공정거래 법률 분석 시스템 — 헤아림 (Hearim) 🏆 (대상 수상)**  
-기업 컴플라이언스 대상 RAG + MCP + 멀티에이전트를 결합한 공정거래 위반 위험도 진단 시스템  
+**2026 서울시 빅데이터 활용 경진대회 · 창업부문 아이디어 기획 최우수상** 🏆
+
+공공데이터와 LLM 멀티에이전트로 가게 성향과 고객 특성을 분석하고, 도보권 내에서 함께 브랜딩할 수 있는 상권을 추천하는 서비스입니다.
+
+[![상권더하기 시연 영상 보기](https://i.ytimg.com/vi/HtO9-WROZZA/mqdefault.jpg)](https://www.youtube.com/shorts/HtO9-WROZZA)
+
+### [헤아림 (Hearim)](https://github.com/2026-DSLab/2026-FTC-Contest)
+
+**AI 공정거래 리스크 진단 시스템 · 대상 수상** 🏆
+
+기업 실무자가 거래 상황을 입력하면 내부 의결서·사례 검색(RAG)과 외부 법령·판례 검색(MCP)을 병렬로 수행합니다. 에이전트가 검색 근거를 검토해 리스크 수준과 추가 확인 사항을 정리합니다.
+
+[![헤아림 시연 영상 보기](https://i.ytimg.com/vi/p8KCin5so3I/mqdefault.jpg)](https://www.youtube.com/watch?v=p8KCin5so3I)
   
 ## 📊 Baekjoon Profile
 

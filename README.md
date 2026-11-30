@@ -52,7 +52,7 @@ A Multi-Faceted Recommender System for Mitigating Filter Bubbles
 
 ### [헤아림 (Hearim)](https://github.com/2026-DSLab/2026-FTC-Contest)
 
-**2026 공정거래 데이터 활용 공모전: 의결서를 AI로 읽 · 대상 수상** 🏆
+**2026 공정거래 데이터 활용 공모전: 의결서를 AI로 읽다 · 대상 수상** 🏆
 
 기업 실무자가 거래 상황을 입력하면 내부 의결서·사례 검색(RAG)과 외부 법령·판례 검색(MCP)을 병렬로 수행합니다. 에이전트가 검색 근거를 검토해 리스크 수준과 추가 확인 사항을 정리합니다.
 

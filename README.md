@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="794" height="1123" alt="제목을 입력해주세요  (1)" src="https://github.com/user-attachments/assets/e40a8c28-4718-4f28-b1f4-5b74c621f4b9" />
-
 <img width="1804" height="979" alt="image" src="https://github.com/user-attachments/assets/a25fed06-422a-4d73-b0d1-ac4b5ed34575" />
 
 </div>
